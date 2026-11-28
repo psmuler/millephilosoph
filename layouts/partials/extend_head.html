@@ -179,8 +179,7 @@
       break-after: avoid;
     }
 
-    ul,
-    ol,
+    /* リスト全体ではなく項目単位で分割を防ぐ（全体だと長いリストが丸ごと次ページへ送られる） */
     li {
       page-break-inside: avoid;
       break-inside: avoid;
